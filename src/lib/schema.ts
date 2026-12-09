@@ -100,7 +100,7 @@ export function websiteGraph() {
 
 export function professionalServiceGraph() {
   return {
-    "@type": "ProfessionalService",
+    "@type": ["ProfessionalService", "LocalBusiness"],
     "@id": serviceId,
     name: `${siteConfig.name} — Central Florida Cleaning Services`,
     url: `${siteConfig.origin}/`,
@@ -112,6 +112,12 @@ export function professionalServiceGraph() {
       : {}),
     currenciesAccepted: "USD",
     paymentAccepted: "Credit Card, Debit Card",
+    address: {
+      "@type": "PostalAddress",
+      addressLocality: siteConfig.address.addressLocality,
+      addressRegion: siteConfig.address.addressRegion,
+      addressCountry: siteConfig.address.addressCountry,
+    },
     openingHoursSpecification: [
       {
         "@type": "OpeningHoursSpecification",

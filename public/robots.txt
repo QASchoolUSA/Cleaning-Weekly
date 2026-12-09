@@ -27,3 +27,6 @@ User-agent: Applebot-Extended
 Allow: /
 
 Sitemap: https://cleaningweekly.com/sitemap.xml
+
+# Machine-readable site facts for AI answer engines
+# https://cleaningweekly.com/llms.txt
